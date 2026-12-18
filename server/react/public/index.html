@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediConnect - Doctor Appointment Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MediConnect</h2>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="login-btn">Login</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Your Health, Our Priority</h1>
+
+            <p>
+                Book appointments with trusted doctors.
+                Quality healthcare is just one click away.
+            </p>
+
+            <button onclick="bookAppointment()">
+                Book Appointment
+            </button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="about">
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+            <div class="service-card">
+                <h3>👨‍⚕️ Find Doctors</h3>
+                <p>Find experienced doctors near you.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>📅 Book Appointments</h3>
+                <p>Schedule appointments easily.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>🏥 Quality Healthcare</h3>
+                <p>Get access to quality healthcare.</p>
+            </div>
+        </div>
+    </section>
+
+<!-- Doctors Section -->
+<section class="doctors" id="doctors">
+
+    <h2>Meet Our Doctors</h2>
+    <p class="doctor-subtitle">
+        Choose from our experienced healthcare professionals.
+    </p>
+
+    <div class="doctor-container">
+
+        <div class="doctor-card">
+            <div class="doctor-icon">
+                <img src="https://st.perplexity.ai/estatic/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6ec20872cefac91c5dfc8a7adf6db642468784df02c9c6f253fb1f53c71070e9209d45deb7fe390476a38729b92b844a48ddb1dcc64f62cf2516b11ba1d47741e7ec08a77081820c5c3750ff985e28679a" alt="Dr.Rahul Sharma" class="doctor-photo">
+            </div>
+            <h3>Dr. Rahul Sharma</h3>
+            <p>Cardiologist</p>
+            <span>Experience: 10 Years</span>
+            <button onclick="bookAppointment('Dr.Rahul Sharma')">
+                Book Now
+            </button>
+        </div>
+
+        <div class="doctor-card">
+            <div class="doctor-icon">
+                <img src="https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTExL3Jhd3BpeGVsX29mZmljZV8zMF95b3VuZ19kb2N0b3JfX2FfaGFsZi1ib2R5X3Bob3RvZ3JhcGhfb2ZfYV95b19lMGIwNTIyYy0yM2U0LTQ2NWMtOTM1OC1hODg2M2VkYWRhZTIucG5n.png" alt="Dr.Priya Reddy" class="doctor-photo">
+            </div>
+            <h3>Dr. Priya Reddy</h3>
+            <p>Dermatologist</p>
+            <span>Experience: 8 Years</span>
+            <button onclick="bookAppointment('Dr.Priya Reddy')">
+                Book Now
+            </button>
+        </div>
+
+        <div class="doctor-card">
+            <div class="doctor-icon">
+                <img src="https://i.pinimg.com/736x/f4/c9/ef/f4c9ef33d04a22050038e9e53eeb7d85.jpg" alt="Dr.Arjun Kumar" class="doctor-photo">
+            </div>
+            <h3>Dr. Arjun Kumar</h3>
+            <p>Neurologist</p>
+            <span>Experience: 12 Years</span>
+            <button onclick="bookAppointment('Dr.Arjun Kumar')">
+                Book Now
+            </button>
+        </div>
+
+    </div>
+</section>
+<!-- Appointment Booking Form -->
+<section class="appointment-section" id="appointment">
+    <h2>Book Your Appointment</h2>
+
+    <form id="bookingForm">
+
+        <label>Doctor Name</label>
+        <input type="text" id="doctorName" readonly>
+
+        <label>Patient Name</label>
+        <input type="text" id="patientName"
+               placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <label>Appointment Date</label>
+        <input type="date" id="date" required>
+
+        <label>Appointment Time</label>
+        <input type="time" id="time" required>
+
+        <button type="submit">Confirm Appointment</button>
+
+    </form>
+</section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>© 2026 MediConnect. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

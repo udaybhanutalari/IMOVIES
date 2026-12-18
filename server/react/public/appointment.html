@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediConnect - Book Appointment</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MediConnect</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#doctors">Doctors</a></li>
+                <li><a href="appointment.html">Appointment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Appointment Form -->
+    <section class="appointment-section">
+
+        <h2>Book Your Appointment</h2>
+
+        <p>Fill in your details to schedule your consultation.</p>
+
+        <form id="bookingForm">
+
+            <label>Doctor Name</label>
+            <input type="text" id="doctorName" readonly required>
+
+            <label>Patient Name</label>
+            <input type="text" id="patientName"
+                placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone"
+                placeholder="Enter your phone number"
+                pattern="[0-9]{10}" required>
+
+            <label>Appointment Date</label>
+            <input type="date" id="date" required>
+
+            <label>Appointment Time</label>
+            <input type="time" id="time" required>
+
+            <button type="submit">
+                Confirm Appointment
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MediConnect. All Rights Reserved.</p>
+    </footer>
+
+    <script src="appointment.js"></script>
+
+</body>
+</html>
